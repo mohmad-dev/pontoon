@@ -50,7 +50,7 @@
         #project-selector,
         #locale-selector {
           display: inline-block;
-          vertical-align: center;
+          vertical-align: middle;
 
           .select .button {
             font-size: var(--font-size-m);
